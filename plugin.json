@@ -1,0 +1,17 @@
+{
+  "pluginName": "长图OCR识别",
+  "description": "识别超长图片中的文字，自动切割去重拼接。支持粘贴、拖拽、选择上传，调用 OCR 接口。",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "homepage": "",
+  "logo": "logo.png",
+  "features": [
+    {
+      "code": "ocr",
+      "explain": "长图OCR识别",
+      "cmds": ["长图", "ocr", "识别图片", "longocr"]
+    }
+  ],
+  "preload": "preload.js",
+  "main": "dist/index.html"
+}
